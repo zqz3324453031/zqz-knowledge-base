@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(python *)",
+      "Bash(where tesseract *)",
+      "Bash(tesseract --version)",
+      "Bash(winget install *)",
+      "Read(//c/Program Files/Tesseract-OCR/**)",
+      "Bash(\"/c/Program Files/Tesseract-OCR/tesseract.exe\" \"C:/Users/2022/Desktop/RAG/image.png\" \"C:/Users/2022/Desktop/RAG/output\" -l chi_sim)",
+      "Bash(\"/c/Program Files/Tesseract-OCR/tesseract.exe\" \"C:/Users/2022/Desktop/RAG/image.png\" \"C:/Users/2022/Desktop/RAG/output\" -l eng)",
+      "Bash(curl *)",
+      "Bash(\"/c/Program Files/Tesseract-OCR/tesseract.exe\" \"C:/Users/2022/Desktop/RAG/image.png\" \"C:/Users/2022/Desktop/RAG/output2\" -l chi_sim+eng --psm 6)",
+      "Bash(\"/c/Program Files/Tesseract-OCR/tesseract.exe\" \"C:/Users/2022/Desktop/RAG/image.png\" \"C:/Users/2022/Desktop/RAG/output3\" -l chi_sim+eng --psm 3)",
+      "Bash(\"/c/Program Files/Tesseract-OCR/tesseract.exe\" \"C:/Users/2022/Desktop/RAG/image_large.png\" \"C:/Users/2022/Desktop/RAG/output_large\" -l chi_sim+eng)",
+      "Bash(\"/c/Program Files/Tesseract-OCR/tesseract.exe\" \"C:/Users/2022/Desktop/RAG/image_processed.png\" \"C:/Users/2022/Desktop/RAG/output_proc\" -l chi_sim+eng)",
+      "Bash(go mod *)",
+      "Bash(go version *)",
+      "Bash(go env *)",
+      "Bash(dir go.*)",
+      "Bash(go build *)"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /api/health               --> rag-server/handlers.(*ChatHandler).HealthCheck-fm (4 handlers)
+[GIN-debug] POST   /api/documents/upload     --> rag-server/handlers.(*DocumentHandler).Upload-fm (4 handlers)
+[GIN-debug] GET    /api/documents            --> rag-server/handlers.(*DocumentHandler).List-fm (4 handlers)
+[GIN-debug] DELETE /api/documents/:id        --> rag-server/handlers.(*DocumentHandler).Delete-fm (4 handlers)
+[GIN-debug] POST   /api/chat                 --> rag-server/handlers.(*ChatHandler).SendMessage-fm (4 handlers)
+[GIN-debug] GET    /api/conversations        --> rag-server/handlers.(*ChatHandler).ListConversations-fm (4 handlers)
+[GIN-debug] GET    /api/conversations/:id    --> rag-server/handlers.(*ChatHandler).GetConversation-fm (4 handlers)
+[GIN-debug] GET    /uploads/*filepath        --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (4 handlers)
+[GIN-debug] HEAD   /uploads/*filepath        --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (4 handlers)
+
+╔══════════════════════════════════════════════╗
+║         RAG Knowledge Base Server            ║
+║           Go + Vue + Docker                   ║
+╠══════════════════════════════════════════════╣
+║  Server:  http://localhost:8080                ║
+║  Health:  http://localhost:8080/api/health     ║
+║  API:     http://localhost:8080/api/*          ║
+╚══════════════════════════════════════════════╝
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://pkg.go.dev/github.com/gin-gonic/gin#readme-don-t-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :8080
+[GIN] 2026/06/07 - 21:21:40 | 200 |      2.6318ms |             ::1 | POST     "/api/documents/upload"
+[GIN] 2026/06/07 - 21:21:41 | 200 |      3.0586ms |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/06/07 - 21:22:07 | 200 |      1.6712ms |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/06/07 - 21:23:07 | 200 |            0s |       127.0.0.1 | GET      "/api/health"
+[GIN] 2026/06/07 - 21:23:07 | 200 |       505.7µs |       127.0.0.1 | GET      "/api/conversations"
+[GIN] 2026/06/07 - 21:23:07 | 200 |            0s |       127.0.0.1 | GET      "/api/health"
+[GIN] 2026/06/07 - 21:23:11 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations/8428d5a4-63c1-4b51-ac6f-894a02544416"
+[GIN] 2026/06/07 - 21:23:11 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations/5001b2e7-762f-4ed0-b92a-cf37a477bdb8"
+[GIN] 2026/06/07 - 21:23:12 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations/8428d5a4-63c1-4b51-ac6f-894a02544416"
+[GIN] 2026/06/07 - 21:23:19 | 200 |      1.0428ms |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/06/07 - 21:23:20 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations"
+[GIN] 2026/06/07 - 21:23:23 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations/5001b2e7-762f-4ed0-b92a-cf37a477bdb8"
+[GIN] 2026/06/07 - 21:23:24 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations/8428d5a4-63c1-4b51-ac6f-894a02544416"
+[GIN] 2026/06/07 - 21:23:25 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations/5001b2e7-762f-4ed0-b92a-cf37a477bdb8"
+[GIN] 2026/06/07 - 21:23:27 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations/8428d5a4-63c1-4b51-ac6f-894a02544416"
+[GIN] 2026/06/07 - 21:23:29 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations/5001b2e7-762f-4ed0-b92a-cf37a477bdb8"
+[GIN] 2026/06/07 - 21:23:30 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations/8428d5a4-63c1-4b51-ac6f-894a02544416"
+[GIN] 2026/06/07 - 21:23:43 | 200 |            0s |       127.0.0.1 | GET      "/api/documents"
+[GIN] 2026/06/07 - 21:24:05 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations"
+[GIN] 2026/06/07 - 21:24:05 | 200 |            0s |       127.0.0.1 | GET      "/api/health"
+[GIN] 2026/06/07 - 21:24:07 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations/8428d5a4-63c1-4b51-ac6f-894a02544416"
+[GIN] 2026/06/07 - 21:24:09 | 200 |      1.0759ms |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/06/07 - 21:24:09 | 200 |            0s |       127.0.0.1 | GET      "/api/conversations"

@@ -1,0 +1,9 @@
+node_modules
+frontend/dist
+frontend/node_modules
+backend/rag-server.exe
+backend/data
+backend/uploads
+.git
+.env
+*.md
